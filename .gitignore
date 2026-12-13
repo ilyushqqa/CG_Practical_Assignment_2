@@ -1,0 +1,35 @@
+# CMake build output
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+#src
+/data/objects.txt
+/data/textures/*.ppm
+/README.md
+
+# Visual Studio and compiled files
+.vs/
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.*
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.tlog/
+*.recipe
+
+# Logs and local CMake presets
+*.log
+CMakeUserPresets.json
